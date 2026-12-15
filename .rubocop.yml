@@ -86,3 +86,5 @@ Style/MinMaxComparison:
   Exclude: ['[0-9][0-9]_*/*.rb']
 Style/MapIntoArray:
   Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/ScriptPermission:
+  Enabled: false
