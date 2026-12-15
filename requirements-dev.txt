@@ -1,0 +1,3 @@
+# Python twins use only the standard library; these are for testing and linting.
+pytest>=8.3
+ruff>=0.8

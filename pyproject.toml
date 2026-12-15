@@ -1,0 +1,26 @@
+# Python side of Complete_Ruby: the twins and project ports are plain scripts,
+# this file only configures pytest and ruff.
+[project]
+name = "complete-ruby-python-twins"
+version = "2.0.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["test", "projects"]
+python_files = ["test_*.py"]
+pythonpath = ["projects/todo_cli", "projects/library_system", "projects/text_analyzer", "projects/html_dsl"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E731", "SIM108", "SIM905"]  # assigned lambdas and "a b c".split() are used on purpose
+
+[tool.ruff.lint.per-file-ignores]
+"projects/*/*.py" = ["E402"]
+# The lessons show some patterns on purpose (literal 'or' defaults, duplicate set items,
+# getattr with a constant name, a leaking loop variable...) so they can be explained.
+"[0-9][0-9]_*/*.py" = ["SIM222", "SIM223", "SIM905", "SIM110", "B007", "B009", "B010", "B018", "B033", "B905", "UP003", "UP031"]

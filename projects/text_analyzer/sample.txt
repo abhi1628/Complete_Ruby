@@ -1,0 +1,5 @@
+Every programming language is a set of trade-offs. Ruby was designed to make programmers happy, so it offers many ways to say the same thing. Python prefers one obvious way to do it, which makes code written by different people look alike.
+
+Both languages are dynamic, both are object oriented, and both have huge communities. A Ruby programmer reaches for blocks and iterators; a Python programmer reaches for comprehensions and generators. The ideas are the same, only the spelling changes!
+
+Why learn two languages at once? Because comparing them shows you what is essential and what is just syntax. When you can write the same program twice, you understand it far better than when you write it once. Try it with the lessons in this repository, and keep notes on what surprised you.
