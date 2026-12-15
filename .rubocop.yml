@@ -1,0 +1,88 @@
+# Style rules for a teaching repository: keep RuboCop's defaults where they
+# teach good habits, relax the ones that fight short demonstration code.
+AllCops:
+  TargetRubyVersion: 3.3
+  NewCops: enable
+  SuggestExtensions: false
+  Exclude:
+    - 'vendor/**/*'
+    - '19_modern_ruby/03_it_block_param.rb' # Ruby 3.4+ syntax
+    - '19_modern_ruby/04_ruby4_features.rb' # Ruby 4.0+ syntax
+
+Layout/LineLength:
+  Max: 120
+
+Metrics:
+  Enabled: false
+
+Style/Documentation:
+  Enabled: false
+
+Style/FormatStringToken:
+  Enabled: false
+
+Naming/MethodParameterName:
+  MinNameLength: 1
+
+Naming/PredicateMethod:
+  Enabled: false
+
+Style/ParallelAssignment:
+  Enabled: false
+
+Lint/ConstantDefinitionInBlock:
+  Exclude:
+    - 'projects/*/test/*'
+
+Style/OneClassPerFile:
+  Enabled: false
+
+# The numbered lessons deliberately show things RuboCop warns about (literal
+# conditions, ===, class variables, float equality, the Hash.new([]) trap ...)
+# so they can be explained. Projects and tests keep these cops on.
+Lint/LiteralAsCondition:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/LiteralInInterpolation:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/EmptyInterpolation:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/FloatComparison:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/SharedMutableDefault:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/DuplicateSetElement:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/TripleQuotes:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Lint/AmbiguousOperatorPrecedence:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/CaseEquality:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/ClassVars:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/StringConcatenation:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/BlockComments:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/RedundantReturn:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/EmptyCaseCondition:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/LambdaCall:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/Lambda:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/OperatorMethodCall:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/BarePercentLiterals:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/RedundantArrayConstructor:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/CommentedKeyword:
+  Enabled: false
+Style/NumericPredicate:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/MinMaxComparison:
+  Exclude: ['[0-9][0-9]_*/*.rb']
+Style/MapIntoArray:
+  Exclude: ['[0-9][0-9]_*/*.rb']
