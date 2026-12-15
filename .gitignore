@@ -1,0 +1,21 @@
+# Ruby
+/.bundle/
+/vendor/
+Gemfile.lock
+*.gem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Files the projects create when you run them
+todo.json
+page.html
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
